@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: service-registry   # better to use kebab-case (ServiceRegistry)
+
+
+eureka:
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+
+
+server:
+  port : 8761
+
